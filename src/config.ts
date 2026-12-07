@@ -18,8 +18,8 @@ export const SITE = {
 
 export const CONTATO = {
   /** Somente dígitos, formato internacional. Confirmado pelo cliente. */
-  whatsapp: '5541999635801' as string | null,
-  whatsappDisplay: '41 99963-5801',
+  whatsapp: '5541987211939' as string | null,
+  whatsappDisplay: '41 98721-1939',
   instagram: '@girassolincorporacoes',
   instagramUrl: 'https://instagram.com/girassolincorporacoes',
   email: '[contato@girassolincorporacoes.com.br]',
